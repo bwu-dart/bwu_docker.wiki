@@ -7,7 +7,7 @@ remote API implementation, but there was a Docker image available containing
 the most recent Docker version: https://github.com/jpetazzo/dind
 
 ### Run dind
-```
+```sh
 docker run --privileged -d -p 1234:1234 -e PORT=1234 jpetazzo/dind
 # 80dcdef... (id of the created container)
 docker exec -ti 80dcdef /bin/sh
