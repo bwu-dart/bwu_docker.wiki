@@ -1,5 +1,20 @@
 # Development
 
+## Run Docker inside Docker
+I use this for testing purposes. When I started developing **bwu_docker** the
+most recent Docker version available as deb package only had a very limited
+remote API implementation, but there was a Docker image available containing
+the most recent Docker version: https://github.com/jpetazzo/dind
+
+### Run dind
+```
+docker run --privileged -d -p 1234:1234 -e PORT=1234 jpetazzo/dind
+# 80dcdef... (id of the created container)
+docker exec -ti 80dcdef /bin/sh
+```
+
+And then I run the **bwu_docker** unit tests just against `http://localhost:1234`
+
 ## Sniff Docker command line client communication
 
 To see what the Docker command line client sends/receives to the Docker service
