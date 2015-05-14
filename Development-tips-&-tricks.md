@@ -37,4 +37,5 @@ To see how they do things:
 
 - https://github.com/apocas/dockerode (node.js module)
 - https://github.com/swipely/docker-api (Ruby)
+- https://github.com/docker/docker-py (Python)
 
