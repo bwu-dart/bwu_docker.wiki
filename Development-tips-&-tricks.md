@@ -40,3 +40,5 @@ To see how they do things:
 - https://github.com/docker/docker-py (Python)
 - a more complete list is here https://docs.docker.com/reference/api/remote_api_client_libraries/
 
+## Docker Remote API issues to follow
+- [Proposal for New and Improved Remote API](https://github.com/docker/docker/issues/5893)
